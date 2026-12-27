@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>Scooby-Doo Refrightened Launcher</AssemblyName>
+    <RootNamespace>ScoobyReMasked</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>1.0.2</Version>
+    <Product>Scooby-Doo: Refrightened</Product>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <DebugType>embedded</DebugType>
+    <ApplicationIcon>refrightened.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="art\header.jpg" LogicalName="ScoobyReMasked.header.jpg" />
+    <EmbeddedResource Include="art\shaggy_scooby.png" LogicalName="ScoobyReMasked.shaggy_scooby.png" />
+    <EmbeddedResource Include="title.ttf" LogicalName="ScoobyReMasked.title.ttf" Condition="Exists('title.ttf')" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,15 @@
+SCOOBY-DOO: REFRIGHTENED - a PC port of Scooby-Doo! Night of 100 Frights by JosiahG
+
+Needs your own GameCube disc image: USA v1.01 (GIHE78, revision 1), .iso/.gcm/.ciso. No game data is included.
+
+1. Open "Scooby-Doo Refrightened.exe".
+2. Choose your disc image on the Play page, then press PLAY.
+
+Display page: resolution, widescreen, 60 fps, anti-aliasing, HD textures, skip intro.
+In game: F10 = settings, F11 = fullscreen / window. Gamepads work right away.
+Keyboard: WASD move, arrows camera, Space A, Left Shift B, R X, F Y, C Z, Q/E L/R, Enter Start, IJKL D-pad.
+
+Saves, settings and mods are in data\UserData. To update, unzip the new release over this folder.
+
+Credits: HD texture pack by dogerki (forums.dolphin-emu.org/Thread-scooby-doo-night-of-100-frights-hd-texture-pack-ai). Button prompts: Kenney Input Prompts (CC0).
+Title font "Scooby Doo" by Lauren Ashpole (fontspace.com/scooby-doo-font-f7039).
